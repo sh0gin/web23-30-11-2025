@@ -1,0 +1,104 @@
+#main {
+        animation: main 2s ease 1;
+}
+
+.main-text {
+    height: 100px;
+}
+
+.slider-style {
+    margin-top: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+    padding-bottom: 30px;
+}
+
+.slider-style #carouselExampleInterval {
+    width: 600px;
+    height: 200px;
+}
+
+
+@keyframes main {
+    0%{
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.cycrle img {
+    margin-top: 20px;
+    width: 220px;
+    height: 220px;
+    border-radius: 60px;
+    cursor: pointer;
+    opacity: .8;
+}
+
+.cycrle img:hover {
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+@media (max-width: 1024px) {
+    .cycrle img {
+        margin-top: 20px;
+        width: 140px;
+        height: 140px;
+        border-radius: 60px;
+        cursor: pointer;
+        opacity: .8;
+    }
+}
+
+.is-valid {
+    animation: is-valid 1s ease 1;
+}
+
+@keyframes is-valid {
+    0%{
+
+    }
+    50% {
+        transform: translateX(20px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.is-invalid {
+    animation: is-invalid 1s ease 1;
+}
+
+@keyframes is-invalid {
+    0%{
+
+    }
+    50% {
+        transform: translateX(-20px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.invalid-feedback {
+    animation: invalid-feedback 1s ease 1;
+}
+
+@keyframes invalid-feedback {
+    0%{
+
+    }
+    50% {
+        transform: translateX(20px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
